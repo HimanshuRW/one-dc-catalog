@@ -1,0 +1,9 @@
+
+mysql/
+slack_bot.txt
+login.sh
+final.sh
+*.env
+
+catalog/Dockerfile.dev
+new_service.md
